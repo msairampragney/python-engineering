@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo" width="54" height="54" />
+<img src="./python-engineering-banner-minimal.svg" alt="Python Engineering" width="100%" />
 
-# PYTHON ENGINEERING
 ### Structured Python Fundamentals, Algorithmic Problem-Solving & Software Engineering Workspace
 
 ![Python 3](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
