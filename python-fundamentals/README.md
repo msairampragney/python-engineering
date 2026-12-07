@@ -26,20 +26,3 @@ The content will evolve as new concepts are explored, implemented, and refined.
 
 ---
 
-## Repository Structure
-
-The directory is organized by programming concepts and related implementations.
-
-```text
-python-fundamentals/
-├── introduction-to-python/
-├── variables-and-data-types/
-├── operators-and-expressions/
-├── conditional-statements/
-├── loops/
-├── functions/
-├── data-structures/
-├── strings/
-├── file-handling/
-├── exception-handling/
-└── object-oriented-programming/
