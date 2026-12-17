@@ -4,8 +4,6 @@
 
 A beginner Python program that stores a person's name and age in variables and prints them to the console.
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=flat-square)
 
 </div>
 
