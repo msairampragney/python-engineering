@@ -1,9 +1,6 @@
-<div align="center">
+<div align="left">
 
 # Python Data Types
-
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
-![Level](https://img.shields.io/badge/Level-Beginner-2EA44F?style=flat-square)
 
 </div>
 
